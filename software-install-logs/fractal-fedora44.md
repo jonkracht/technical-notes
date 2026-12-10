@@ -53,6 +53,7 @@ Installed May 2026
 * gnome-shell-extension-manager  https://flathub.org/en/apps/com.mattjakeman.ExtensionManager
 * signal (messenger)
 * mousam (weather app)
+* xournal++ (pdf annotator)
 
 
 ## Pip
